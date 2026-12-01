@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeCart | Curated Multi-Category Luxury Boutique</title>
+  <meta name="description" content="LuxeCart — Discover curated Fashion, Electronics, Beauty & Skincare, Home & Living, Accessories, and Footwear in Pakistan." />
+  <script>
+    (function(){try{var t=localStorage.getItem("luxecart_theme_v1");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-badge">Autumn / Winter Editorial</span>
+            <h1 class="hero-title">Elevated Essentials for <em>Modern Living</em></h1>
+            <p class="hero-desc">
+              Explore 36 curated pieces across tailored fashion, precision electronics, botanical skincare, artisanal homeware, leather accessories, and handcrafted footwear.
+            </p>
+            <div class="hero-cta-group">
+              <a href="shop.html" class="btn btn-primary btn-lg">Shop Now</a>
+              <a href="shop.html?offer=true" class="btn btn-outline btn-lg">View Special Offers</a>
+            </div>
+            <div class="hero-metrics">
+              <div class="hero-metric">
+                <strong>36+</strong>
+                <span>Curated Pieces</span>
+              </div>
+              <div class="hero-metric">
+                <strong>6</strong>
+                <span>Signature Categories</span>
+              </div>
+              <div class="hero-metric">
+                <strong>PKR 15k+</strong>
+                <span>Free Delivery</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img src="images/hero-editorial.jpg" alt="LuxeCart curated fashion and lifestyle collection" onerror="this.onerror=null;this.src='images/fallback.svg';" />
+            </div>
+            <div class="hero-floating-card">
+              <div class="hero-floating-dot">&#9733;</div>
+              <div>
+                <strong>Rated 4.8 / 5.0</strong>
+                <span>Across 3,200+ curated reviews</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="trust-strip">
+          <div class="trust-item">
+            <div class="trust-icon">&#10003;</div>
+            <div>
+              <h3>Curated Quality</h3>
+              <p>Six distinct lifestyle categories</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">&#9873;</div>
+            <div>
+              <h3>PKR Transparent Pricing</h3>
+              <p>Complimentary delivery over 15,000</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">&#9733;</div>
+            <div>
+              <h3>Instant Wishlist &amp; Cart</h3>
+              <p>Persistent browser storage</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">&#9881;</div>
+            <div>
+              <h3>Demo Storefront</h3>
+              <p>Safe frontend-only checkout</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Departments</span>
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Six refined collections tailored for wardrobe, workspace, self-care, and home.</p>
+          </div>
+          <a href="shop.html" class="btn btn-outline btn-sm">Explore All &rarr;</a>
+        </div>
+        <div class="categories-grid" id="home-categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- Best-Selling Products -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Most Coveted</span>
+            <h2 class="section-title">Best-Selling Pieces</h2>
+            <p class="section-subtitle">Our highest-rated signatures chosen by discerning shoppers across Pakistan.</p>
+          </div>
+          <a href="shop.html?sort=rating-desc" class="btn btn-outline btn-sm">View All Bestsellers &rarr;</a>
+        </div>
+        <div class="products-grid" id="home-bestsellers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Promotional Split Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="promo-split">
+          <div class="promo-content">
+            <span class="section-eyebrow">Seasonal Privilege</span>
+            <h2>Enjoy 10% Off Your Curated Demo Order</h2>
+            <p>Apply our signature atelier code during demonstration checkout to experience instant savings alongside complimentary shipping over PKR 15,000.</p>
+            <div class="promo-code-pill">
+              <span>Code:</span>
+              <strong>LUXE10</strong>
+            </div>
+            <div>
+              <a href="shop.html?offer=true" class="btn btn-gold btn-lg">Shop Seasonal Offers</a>
+            </div>
+          </div>
+          <div class="promo-image">
+            <img src="images/promo-atelier.jpg" alt="LuxeCart Atelier Seasonal Collection" onerror="this.onerror=null;this.src='images/fallback.svg';" />
+          </div>
+        </div>
+
+        <div class="dual-banners">
+          <div class="mini-banner mini-banner-burgundy">
+            <div>
+              <span class="section-eyebrow" style="color:#DFBE76;">New Season</span>
+              <h3>Architectural Outerwear &amp; Footwear</h3>
+              <p style="color:#E7DCE0;margin-top:8px;">Double-faced cashmere coats paired with Italian suede Chelsea boots.</p>
+            </div>
+            <div>
+              <a href="shop.html?category=fashion" class="btn btn-gold btn-sm">Browse Fashion</a>
+            </div>
+          </div>
+          <div class="mini-banner mini-banner-beige">
+            <div>
+              <span class="section-eyebrow">Living &amp; Rituals</span>
+              <h3>Botanical Skincare &amp; Ceramic Living</h3>
+              <p style="color:var(--lc-text-muted);margin-top:8px;">Vitamin C serums, oud extraits, and wheel-thrown tableware.</p>
+            </div>
+            <div>
+              <a href="shop.html?category=beauty" class="btn btn-primary btn-sm">Browse Skincare</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Just Landed</span>
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-subtitle">Freshly curated additions across Knitwear, Acoustics, Botanicals, and Lighting.</p>
+          </div>
+          <a href="shop.html?sort=newest" class="btn btn-outline btn-sm">See All New Arrivals &rarr;</a>
+        </div>
+        <div class="products-grid" id="home-new-arrivals-grid"></div>
+      </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Curated Value</span>
+            <h2 class="section-title">Special Offers</h2>
+            <p class="section-subtitle">Limited-time markdowns on flagship pieces while demo stock lasts.</p>
+          </div>
+          <a href="shop.html?offer=true" class="btn btn-outline btn-sm">View All Offers &rarr;</a>
+        </div>
+        <div class="products-grid" id="home-offers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Client Impressions</span>
+            <h2 class="section-title">Words from Our Community</h2>
+          </div>
+        </div>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"The Burgundy Cashmere Overcoat and leather tote feel effortlessly timeless. The PKR pricing and clean browsing flow make LuxeCart a pleasure to explore."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">Z</div>
+              <div>
+                <strong>Zainab Tariq</strong>
+                <span>Lahore &middot; Verified Demo Review</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"Switching between the Studio ANC Headphones and the Pour-Over Set in one minimalist boutique is refreshing. Dark mode looks stunning at night."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">H</div>
+              <div>
+                <strong>Hamza Siddiqui</strong>
+                <span>Karachi &middot; Verified Demo Review</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"Love how the wishlist and cart persist smoothly in the browser, and the product quick-view modal lets me inspect details without losing my place."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">M</div>
+              <div>
+                <strong>Maham Raza</strong>
+                <span>Islamabad &middot; Verified Demo Review</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <span class="section-eyebrow">Private Dispatch</span>
+            <h2 class="section-title" style="font-size:2.1rem;">Join the LuxeCart Journal</h2>
+            <p style="color:var(--lc-text-muted);margin-top:8px;">Receive early access to seasonal lookbooks, limited releases, and exclusive promo codes. Stored locally in this browser demo.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <div class="newsletter-input-row">
+              <input type="email" id="newsletter-email" placeholder="Enter your email address..." required />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <span class="form-error" id="newsletter-error"></span>
+            <span class="form-hint">Frontend demo subscription — no external mailing list is contacted.</span>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

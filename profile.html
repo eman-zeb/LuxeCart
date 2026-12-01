@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Profile | LuxeCart</title>
+  <meta name="description" content="Manage your demo customer profile and saved shipping information on LuxeCart." />
+  <script>
+    (function(){try{var t=localStorage.getItem("luxecart_theme_v1");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Customer Profile</span>
+        </nav>
+        <h1 class="section-title">Customer Profile</h1>
+        <p class="section-subtitle">Your shipping details are stored locally in this browser only — not on any server.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="demo-banner">
+          <div>
+            <strong>Browser-Based Demo Profile:</strong> This is not a real secure account. No password, authentication, or server storage is used. Data persists only in your browser's LocalStorage and is private to this device.
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 2fr;gap:28px;align-items:start;">
+          <!-- Stats sidebar -->
+          <aside class="panel-card">
+            <div style="text-align:center;padding:16px 0 24px;">
+              <div style="width:72px;height:72px;border-radius:50%;background:var(--lc-burgundy);color:#FAF7F2;display:grid;place-items:center;font-family:var(--font-serif);font-size:2rem;font-weight:700;margin:0 auto 14px;">L</div>
+              <div style="font-family:var(--font-serif);font-size:1.4rem;">LuxeCart Member</div>
+              <div style="font-size:0.8rem;color:var(--lc-text-muted);margin-top:4px;">Browser-local demo profile</div>
+            </div>
+            <div style="border-top:1px solid var(--lc-border);padding-top:18px;display:flex;flex-direction:column;gap:14px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-size:0.88rem;color:var(--lc-text-muted);">Demo Orders</span>
+                <strong id="prof-orders-count">0</strong>
+              </div>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-size:0.88rem;color:var(--lc-text-muted);">Wishlist Saves</span>
+                <strong id="prof-wish-count">0</strong>
+              </div>
+            </div>
+            <div style="border-top:1px solid var(--lc-border);padding-top:18px;margin-top:6px;display:flex;flex-direction:column;gap:10px;">
+              <a href="orders.html" class="btn btn-outline btn-sm">View My Orders</a>
+              <a href="wishlist.html" class="btn btn-outline btn-sm">View Wishlist</a>
+              <a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a>
+            </div>
+          </aside>
+
+          <!-- Edit form -->
+          <div class="panel-card">
+            <h2 style="font-family:var(--font-serif);font-size:1.65rem;margin-bottom:18px;">Shipping Information</h2>
+            <form id="profile-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="prof-name">Full Name</label>
+                  <input type="text" id="prof-name" class="input-field" placeholder="Your full name" />
+                </div>
+                <div class="form-group">
+                  <label for="prof-email">Email Address</label>
+                  <input type="email" id="prof-email" class="input-field" placeholder="email@example.com" />
+                </div>
+                <div class="form-group">
+                  <label for="prof-phone">Phone Number</label>
+                  <input type="tel" id="prof-phone" class="input-field" placeholder="e.g. 0300-1234567" />
+                </div>
+                <div class="form-group">
+                  <label for="prof-city">City</label>
+                  <input type="text" id="prof-city" class="input-field" placeholder="e.g. Karachi, Lahore" />
+                </div>
+                <div class="form-group full">
+                  <label for="prof-address">Street Address</label>
+                  <input type="text" id="prof-address" class="input-field" placeholder="House / Flat, Street, Area" />
+                </div>
+                <div class="form-group">
+                  <label for="prof-postal">Postal Code</label>
+                  <input type="text" id="prof-postal" class="input-field" placeholder="e.g. 75500" />
+                </div>
+              </div>
+              <div style="display:flex;gap:12px;margin-top:22px;flex-wrap:wrap;">
+                <button type="submit" class="btn btn-primary">Save to Browser</button>
+                <button type="button" id="prof-reset-btn" class="btn btn-danger-outline">Clear Profile</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

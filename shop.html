@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Catalog | LuxeCart</title>
+  <meta name="description" content="Browse all 36 curated products across Fashion, Electronics, Beauty & Skincare, Home & Living, Accessories, and Footwear." />
+  <script>
+    (function(){try{var t=localStorage.getItem("luxecart_theme_v1");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Shop Catalog</span>
+        </nav>
+        <h1 class="section-title">The Curated Catalog</h1>
+        <p class="section-subtitle">Filter instantaneously across six departments, price ranges, and ratings.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="shop-layout">
+          <!-- Filters Sidebar -->
+          <aside class="filter-sidebar" aria-label="Product Filters">
+            <div class="filter-group">
+              <h3>Categories</h3>
+              <div class="filter-category-list" id="filter-categories"></div>
+            </div>
+
+            <div class="filter-group">
+              <h3>Price Range (PKR)</h3>
+              <div class="price-inputs">
+                <div>
+                  <label for="filter-min-price" class="sr-only">Minimum Price</label>
+                  <input type="number" id="filter-min-price" class="input-field" placeholder="Min" min="0" step="500" />
+                </div>
+                <div>
+                  <label for="filter-max-price" class="sr-only">Maximum Price</label>
+                  <input type="number" id="filter-max-price" class="input-field" placeholder="Max" min="0" step="500" />
+                </div>
+              </div>
+            </div>
+
+            <div class="filter-group" style="display:flex;flex-direction:column;gap:10px;">
+              <h3>Refinements</h3>
+              <label style="display:flex;align-items:center;gap:8px;font-size:0.88rem;cursor:pointer;">
+                <input type="checkbox" id="filter-offer-only" />
+                <span>Special Offers Only</span>
+              </label>
+              <label style="display:flex;align-items:center;gap:8px;font-size:0.88rem;cursor:pointer;">
+                <input type="checkbox" id="filter-instock-only" />
+                <span>In Stock Only</span>
+              </label>
+            </div>
+
+            <button type="button" class="btn btn-outline btn-sm" id="filter-clear-btn">Clear All Filters</button>
+          </aside>
+
+          <!-- Main Catalog Area -->
+          <div>
+            <div class="shop-toolbar">
+              <div class="shop-toolbar-left">
+                <div class="shop-search-inline">
+                  <label for="shop-search-input" class="sr-only">Search products by name</label>
+                  <input type="search" id="shop-search-input" class="input-field" placeholder="Search by product name..." />
+                </div>
+                <span class="results-count" id="shop-results-count">Showing 36 products</span>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:10px;">
+                <label for="shop-sort-select" style="font-size:0.84rem;color:var(--lc-text-muted);white-space:nowrap;">Sort by:</label>
+                <select id="shop-sort-select" class="select-field" style="width:auto;min-width:190px;">
+                  <option value="featured">Featured &amp; Bestsellers</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating-desc">Highest Rated</option>
+                  <option value="newest">New Arrivals</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="shop-grid" id="shop-products-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

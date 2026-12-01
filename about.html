@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About LuxeCart | The Curated Maison</title>
+  <meta name="description" content="Learn about LuxeCart — a curated multi-category boutique concept built as a frontend-only demonstration portfolio project." />
+  <script>
+    (function(){try{var t=localStorage.getItem("luxecart_theme_v1");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>About LuxeCart</span>
+        </nav>
+        <h1 class="section-title">About LuxeCart</h1>
+        <p class="section-subtitle">A curated lifestyle boutique built with pure HTML5, CSS3, and Vanilla JavaScript.</p>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="section">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;">
+          <div>
+            <span class="section-eyebrow">Our Story</span>
+            <h2 class="section-title">Luxury Curated for Modern Life</h2>
+            <p style="color:var(--lc-text-muted);margin-top:14px;font-size:1.02rem;">LuxeCart is a demonstration e-commerce boutique that brings together six refined lifestyle categories — Fashion, Electronics, Beauty & Skincare, Home & Living, Accessories, and Footwear — under a single premium brand identity.</p>
+            <p style="color:var(--lc-text-muted);margin-top:12px;font-size:0.96rem;">Built entirely with frontend technologies (HTML5, CSS3, Vanilla JavaScript), LuxeCart demonstrates a complete, real-world quality shopping experience without any backend server, database, or paid API dependencies.</p>
+            <div style="display:flex;gap:14px;margin-top:22px;flex-wrap:wrap;">
+              <a href="shop.html" class="btn btn-primary">Explore Catalog</a>
+              <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+            </div>
+          </div>
+          <div style="background:var(--lc-beige);border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:1/1;">
+            <img src="images/promo-atelier.jpg" alt="LuxeCart Atelier — curated lifestyle" style="width:100%;height:100%;object-fit:cover;" onerror="this.onerror=null;this.src='images/fallback.svg';" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section section-muted">
+      <div class="container">
+        <div style="text-align:center;margin-bottom:36px;">
+          <span class="section-eyebrow">Our Pillars</span>
+          <h2 class="section-title">What We Stand For</h2>
+        </div>
+        <div class="trust-strip" style="grid-template-columns:repeat(4,1fr);">
+          <div class="trust-item">
+            <div class="trust-icon">&#9674;</div>
+            <div>
+              <h3>Premium Curation</h3>
+              <p>Every product is selected for quality, craftsmanship, and relevance to contemporary living.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">&#9881;</div>
+            <div>
+              <h3>Technical Excellence</h3>
+              <p>Built with semantic HTML5, modern CSS custom properties, and clean vanilla JavaScript — no frameworks needed.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">&#9654;</div>
+            <div>
+              <h3>Performance First</h3>
+              <p>Lazy-loaded images, minimal runtime footprint, and instant filter responses for a fluid browsing experience.</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">&#10022;</div>
+            <div>
+              <h3>Privacy Conscious</h3>
+              <p>All shopping data persists only in your browser's LocalStorage — nothing is transmitted to any server.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section">
+      <div class="container">
+        <div class="prose-card">
+          <h2>Technology & Architecture</h2>
+          <p>LuxeCart is a fully self-contained frontend project, deployable on GitHub Pages with zero server configuration. The architecture emphasises clean separation of concerns across five JavaScript modules:</p>
+          <ul>
+            <li><strong>products.js</strong> — 36-product catalogue and category definitions</li>
+            <li><strong>storage.js</strong> — Safe LocalStorage read/write for cart, wishlist, orders, profile, and theme</li>
+            <li><strong>cart.js</strong> — Cart state management, quantity controls, and order summary calculations</li>
+            <li><strong>wishlist.js</strong> — Wishlist toggle, move-to-cart, and persistence</li>
+            <li><strong>checkout.js</strong> — Form validation, demo order generation, and simulated status cycling</li>
+            <li><strong>app.js</strong> — Shared UI shell, page controllers, event delegation, toast system, and modal management</li>
+          </ul>
+          <h2>Design System</h2>
+          <p>The visual identity centres on a five-colour palette — Burgundy (#6B1D2F), Ivory White (#FAF7F2), Charcoal Black (#1C1B1A), Warm Beige (#EFE8DC), and Subtle Gold (#C8A253) — implemented through CSS custom properties supporting seamless light/dark theme switching.</p>
+          <h2>GitHub Pages Compatibility</h2>
+          <p>All asset paths are relative, and no server-side routing is required. Simply push to a GitHub repository and enable Pages from the main branch to publish the site instantly.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

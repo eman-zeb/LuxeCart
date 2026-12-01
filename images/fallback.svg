@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="LuxeCart Product Placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#EFE8DC"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFBE76"/>
+      <stop offset="100%" stop-color="#9E7B33"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="36" y="36" width="728" height="728" fill="none" stroke="#C8A253" stroke-opacity="0.35" stroke-width="2"/>
+  <g transform="translate(400, 365)">
+    <path d="M-48 -30 L-48 48 C-48 56 -42 62 -34 62 L34 62 C42 62 48 56 48 48 L48 -30 Z" fill="none" stroke="#6B1D2F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-24 -30 C-24 -54 -14 -68 0 -68 C14 -68 24 -54 24 -30" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-12 6 L-12 30 L12 30" fill="none" stroke="#6B1D2F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="400" y="485" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="6" fill="#1C1B1A">LUXECART</text>
+  <text x="400" y="520" text-anchor="middle" font-family="sans-serif" font-size="15" letter-spacing="3" fill="#6B1D2F">CURATED COLLECTION</text>
+</svg>

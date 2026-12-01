@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & FAQ | LuxeCart</title>
+  <meta name="description" content="Contact LuxeCart with enquiries, and browse frequently asked questions about this demonstration storefront." />
+  <script>
+    (function(){try{var t=localStorage.getItem("luxecart_theme_v1");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact &amp; FAQ</span>
+        </nav>
+        <h1 class="section-title">Contact &amp; FAQ</h1>
+        <p class="section-subtitle">Send a demo enquiry or browse answers about this portfolio demonstration storefront.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;">
+
+          <!-- Contact Form -->
+          <div class="panel-card">
+            <h2 style="font-family:var(--font-serif);font-size:1.7rem;margin-bottom:6px;">Send a Message</h2>
+            <p style="color:var(--lc-text-muted);font-size:0.9rem;margin-bottom:20px;">This is a demonstration contact form. No server receives or stores your message.</p>
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="cnt-name">Full Name *</label>
+                  <input type="text" id="cnt-name" class="input-field" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="cnt-email">Email Address *</label>
+                  <input type="email" id="cnt-email" class="input-field" placeholder="email@example.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="cnt-subject">Subject</label>
+                  <select id="cnt-subject" class="select-field">
+                    <option>General Enquiry</option>
+                    <option>Order Support (Demo)</option>
+                    <option>Product Question</option>
+                    <option>Technical Feedback</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label for="cnt-message">Message *</label>
+                  <textarea id="cnt-message" class="input-field textarea-field" rows="5" placeholder="Describe your enquiry..." required style="resize:vertical;"></textarea>
+                </div>
+              </div>
+              <div style="margin-top:18px;">
+                <button type="submit" class="btn btn-primary">Send Demo Message</button>
+              </div>
+              <p style="font-size:0.76rem;color:var(--lc-text-subtle);margin-top:10px;">Frontend simulation — no data is transmitted or stored externally.</p>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <div class="panel-card" style="margin-bottom:20px;">
+              <h2 style="font-family:var(--font-serif);font-size:1.5rem;margin-bottom:14px;">Demo Contact Details</h2>
+              <div style="display:flex;flex-direction:column;gap:14px;font-size:0.9rem;color:var(--lc-text-muted);">
+                <div><strong style="color:var(--lc-text);">Location:</strong> Portfolio Demonstration — Online Only</div>
+                <div><strong style="color:var(--lc-text);">Email (Demo):</strong> hello@luxecart.demo</div>
+                <div><strong style="color:var(--lc-text);">Phone (Demo):</strong> +92 300 000 0000</div>
+                <div><strong style="color:var(--lc-text);">Hours (Demo):</strong> Mon–Sat 10:00 – 20:00 PKT</div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h2 style="font-family:var(--font-serif);font-size:1.5rem;margin-bottom:14px;">Demo Delivery Policy</h2>
+              <ul style="color:var(--lc-text-muted);font-size:0.88rem;display:flex;flex-direction:column;gap:9px;">
+                <li>&#9679; Complimentary delivery on orders over PKR 15,000 (simulated)</li>
+                <li>&#9679; Standard nationwide delivery fee: PKR 350 (simulated)</li>
+                <li>&#9679; Estimated demo transit: 3–5 business days (simulated)</li>
+                <li>&#9679; Demo promo code <strong>LUXE10</strong> applies a 10% discount</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-muted">
+      <div class="container">
+        <div style="text-align:center;margin-bottom:36px;">
+          <span class="section-eyebrow">Common Questions</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div style="max-width:800px;margin:0 auto;">
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                Is LuxeCart a real online store?
+                <span>+</span>
+              </button>
+              <div class="faq-content">
+                <p>No. LuxeCart is a frontend-only demonstration portfolio project built for educational and presentation purposes. No real products are sold, no actual payments are processed, and no items are physically shipped.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                How does the shopping cart and wishlist work?
+                <span>+</span>
+              </button>
+              <div class="faq-content">
+                <p>Both the cart and wishlist use your browser's built-in LocalStorage API to persist data entirely on your device. No server communication occurs. The data is private to your browser and will remain after page refreshes until you manually clear it.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                Does the checkout process a real payment?
+                <span>+</span>
+              </button>
+              <div class="faq-content">
+                <p>Absolutely not. The checkout is a demonstration form that validates shipping details and generates a simulated order number stored locally in your browser. No card numbers, CVV codes, banking passwords, or any real payment credentials are requested or processed.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                How do I use the promo code?
+                <span>+</span>
+              </button>
+              <div class="faq-content">
+                <p>Enter the demo code <strong>LUXE10</strong> in the promo code field on the checkout page and click "Apply". This applies a simulated 10% discount to your order total for demonstration purposes.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                What happens to my profile and order data?
+                <span>+</span>
+              </button>
+              <div class="faq-content">
+                <p>All profile information and demo orders are stored exclusively in your browser's LocalStorage. Data never leaves your device. Each visitor's browser maintains its own independent local dataset.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                How do I switch between light and dark mode?
+                <span>+</span>
+              </button>
+              <div class="faq-content">
+                <p>Click the sun/moon icon in the top navigation bar to toggle between light and dark themes. Your preference is saved in LocalStorage and persists across pages and browser refreshes.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                Can I deploy this on GitHub Pages?
+                <span>+</span>
+              </button>
+              <div class="faq-content">
+                <p>Yes. All file paths are relative, and there is no backend requirement. Simply push the LuxeCart folder to a GitHub repository and enable GitHub Pages from the repository Settings under Pages, selecting the main branch root.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
